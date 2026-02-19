@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SecurePass Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🔐 SecurePass Pro</h2>
+</header>
+
+<main>
+    <div class="container">
+        <h1>Create Secure Password</h1>
+
+        <div class="input-box">
+            <input type="password" id="password" placeholder="Enter your password">
+            <span id="toggle">👁️</span>
+        </div>
+
+        <div class="strength-meter">
+            <div id="strength-bar"></div>
+        </div>
+
+        <p id="strength-text"></p>
+        <p id="crack-time"></p>
+
+        <ul class="requirements">
+            <li id="length">✔ At least 8 characters</li>
+            <li id="uppercase">✔ Contains uppercase letter</li>
+            <li id="lowercase">✔ Contains lowercase letter</li>
+            <li id="number">✔ Contains number</li>
+            <li id="special">✔ Contains special character</li>
+        </ul>
+
+        <div id="messageBox" class="message">
+            Your password is weak.
+        </div>
+
+        <button id="submitBtn" disabled>Submit Password</button>
+    </div>
+</main>
+
+<footer>
+    <p>SecurePass Pro | Designed by Bhumika </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
